@@ -1,5 +1,5 @@
 // Lift Log offline cache. Bump VERSION when you upload changed files.
-const VERSION = 'liftlog-v1';
+const VERSION = 'liftlog-v2';
 const FONTS = VERSION + '-fonts';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
 
